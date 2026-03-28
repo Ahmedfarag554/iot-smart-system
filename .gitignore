@@ -1,0 +1,20 @@
+# Flutter
+.dart_tool/
+.packages
+build/
+
+# Android
+android/.gradle/
+android/app/build/
+
+# iOS
+ios/Pods/
+
+# PlatformIO
+.pio/
+
+# VSCode
+.vscode/
+
+# System
+.DS_Store
